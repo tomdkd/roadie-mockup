@@ -1,0 +1,9 @@
+services:
+  back:
+    volumes:
+      - ./back:/var/www/html
+
+  frontend:
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
